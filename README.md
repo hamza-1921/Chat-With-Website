@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## 🌐 Chat with Website (URL-based RAG Assistant)
 
-## Getting Started
+Built an AI-powered “Chat with Website” application using Next.js, JavaScript, and Tailwind CSS that allows users to enter any website URL and interact with its content through a smart chat interface. The system uses RAG (Retrieval-Augmented Generation) with Google Gemini API to understand and answer questions based on the website data.
 
-First, run the development server:
+The application scrapes and processes webpage content, converts it into embeddings, and stores them in Upstash vector database for fast semantic retrieval. When a user asks a question, the most relevant content chunks are fetched and sent to the AI model to generate accurate, context-aware responses.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+### 🚀 Key Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+* 🌐 Chat with any website using its URL
+* 🧠 RAG-based semantic search over webpage content
+* ⚡ Real-time AI responses using Gemini API
+* 📦 Fast vector storage with Upstash
+* 💬 Interactive chat UI with history support
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 💡 Why it is useful
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* 📚 Turns any website into a Q&A knowledge base
+* ⏱️ Saves time by avoiding manual reading of long pages
+* 🔍 Improves research efficiency for students & developers
+* 🧠 Provides accurate answers grounded in real website data
+* 🚀 Useful for documentation, blogs, and research papers
 
-## Learn More
+### 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+* Next.js
+* JavaScript
+* Tailwind CSS
+* Google API
+* Upstash Vector DB
+* RAG pipeline (embedding + retrieval + generation)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project transforms any static website into an **interactive AI knowledge assistant**, making web content searchable, conversational, and instantly accessible 🌐🤖
